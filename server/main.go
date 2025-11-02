@@ -6,7 +6,7 @@ import (
 	"net"
 
 	"google.golang.org/grpc"
-	pb "mydata/codes/2025/go-grpc-simple-service/helloworld"
+	pb "github.com/kiquetal/go-grpc-simple-service/helloworld"
 )
 
 const (
