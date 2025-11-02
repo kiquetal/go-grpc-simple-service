@@ -44,9 +44,10 @@ This project demonstrates a simple Go gRPC service with a server and a client, b
 2.  **Generated Go gRPC Code**: Used `protoc` to generate Go source files (`hello.pb.go` and `hello_grpc.pb.go`) from `hello.proto` into the `helloworld/` directory.
 
     ```bash
-    protoc --go_out=./ --go_opt=paths=source_relative --go-grpc_out=./ --go-grpc_opt=paths=source_relative hello.proto
-    ```
+    
+ 	protoc --go_out=./helloworld --go_opt=paths=source_relative --go-grpc_out=./helloworld --go-grpc_opt=paths=source_relative hello.proto
 
+ ```
 3.  **Created `server/main.go`**: Implemented the gRPC server that listens on port `50051` and responds to `SayHello` requests.
 
 4.  **Created `client/main.go`**: Implemented a gRPC client that connects to the server and sends a `SayHello` request, printing the response.
